@@ -659,6 +659,234 @@
           "descrizione_completa": "Half a day between Odescalchi Castle and the lake."
         }
       }
+    },
+    {
+      "tipo": "digitale",
+      "id": "corso-di-pasta",
+      "nome": "Corso di pasta fresca a Roma",
+      "categoria": "tour",
+      "prezzo_centesimi": 6500,
+      "descrizione": "Impasti, tiri la sfoglia e poi mangi quello che hai preparato.",
+      "descrizione_completa": "Impasti, tiri la sfoglia e poi mangi quello che hai preparato.",
+      "immagine": "assets/images/tour/corso-di-pasta.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Pasta Making Class in Rome",
+          "descrizione": "Knead, roll and then eat what you made.",
+          "descrizione_completa": "Knead, roll and then eat what you made."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "corso-gelato",
+      "nome": "Laboratorio di gelato artigianale",
+      "categoria": "tour",
+      "prezzo_centesimi": 4500,
+      "descrizione": "Scopri come nasce un buon gelato, con assaggio finale.",
+      "descrizione_completa": "Scopri come nasce un buon gelato, con assaggio finale.",
+      "immagine": "assets/images/tour/corso-gelato.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Gelato Making Class",
+          "descrizione": "See how good gelato is made, with a tasting.",
+          "descrizione_completa": "See how good gelato is made, with a tasting."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "mercato-street-food",
+      "nome": "Mercato Trionfale e street food",
+      "categoria": "tour",
+      "prezzo_centesimi": 4900,
+      "descrizione": "Tra i banchi di un grande mercato romano, assaggiando.",
+      "descrizione_completa": "Tra i banchi di un grande mercato romano, assaggiando.",
+      "immagine": "assets/images/tour/mercato-street-food.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Trionfale Market Street Food",
+          "descrizione": "Taste your way through a large Roman market.",
+          "descrizione_completa": "Taste your way through a large Roman market."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "vaticano-presto",
+      "nome": "Vaticano con ingresso anticipato",
+      "categoria": "tour",
+      "prezzo_centesimi": 8900,
+      "descrizione": "I Musei al mattino presto, con meno folla.",
+      "descrizione_completa": "I Musei al mattino presto, con meno folla.",
+      "immagine": "assets/images/tour/vaticano-presto.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Early Entry Vatican Tour",
+          "descrizione": "The Museums early in the morning, with fewer crowds.",
+          "descrizione_completa": "The Museums early in the morning, with fewer crowds."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "altare-della-patria",
+      "nome": "Ascensore panoramico Altare della Patria",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 1800,
+      "descrizione": "Il centro di Roma visto dalle terrazze del Vittoriano.",
+      "descrizione_completa": "Il centro di Roma visto dalle terrazze del Vittoriano.",
+      "immagine": "assets/images/tour/altare-della-patria.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Altar of the Fatherland Lift",
+          "descrizione": "Central Rome from the Vittoriano terraces.",
+          "descrizione_completa": "Central Rome from the Vittoriano terraces."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "mercati-di-traiano",
+      "nome": "Biglietto Mercati di Traiano",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 1500,
+      "descrizione": "Botteghe e aule romane affacciate sui Fori.",
+      "descrizione_completa": "Botteghe e aule romane affacciate sui Fori.",
+      "immagine": "assets/images/tour/mercati-di-traiano.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Trajan’s Markets Ticket",
+          "descrizione": "Roman halls and shops overlooking the Forums.",
+          "descrizione_completa": "Roman halls and shops overlooking the Forums."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "domus-aurea",
+      "nome": "Biglietto Domus Aurea",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 2600,
+      "descrizione": "La reggia sotterranea di Nerone.",
+      "descrizione_completa": "La reggia sotterranea di Nerone.",
+      "immagine": "assets/images/tour/domus-aurea.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Domus Aurea Ticket",
+          "descrizione": "Nero’s buried palace.",
+          "descrizione_completa": "Nero’s buried palace."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "ara-pacis",
+      "nome": "Biglietto Museo dell’Ara Pacis",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 1300,
+      "descrizione": "L’altare della pace di Augusto in un museo moderno.",
+      "descrizione_completa": "L’altare della pace di Augusto in un museo moderno.",
+      "immagine": "assets/images/tour/ara-pacis.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Ara Pacis Museum Ticket",
+          "descrizione": "Augustus’ altar of peace in a modern museum.",
+          "descrizione_completa": "Augustus’ altar of peace in a modern museum."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "palazzo-barberini",
+      "nome": "Biglietto Palazzo Barberini",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 1500,
+      "descrizione": "Grandi dipinti in uno dei palazzi più belli di Roma.",
+      "descrizione_completa": "Grandi dipinti in uno dei palazzi più belli di Roma.",
+      "immagine": "assets/images/tour/palazzo-barberini.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Palazzo Barberini Ticket",
+          "descrizione": "Great paintings in one of Rome’s finest palaces.",
+          "descrizione_completa": "Great paintings in one of Rome’s finest palaces."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "caserta",
+      "nome": "Reggia di Caserta da Roma",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 9900,
+      "descrizione": "La grande reggia borbonica e il suo parco.",
+      "descrizione_completa": "La grande reggia borbonica e il suo parco.",
+      "immagine": "assets/images/tour/caserta.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Caserta Royal Palace from Rome",
+          "descrizione": "The great Bourbon palace and its park.",
+          "descrizione_completa": "The great Bourbon palace and its park."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "caprarola-bomarzo",
+      "nome": "Caprarola e Parco dei Mostri di Bomarzo",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 7500,
+      "descrizione": "Villa Farnese e le sculture nel bosco della Tuscia.",
+      "descrizione_completa": "Villa Farnese e le sculture nel bosco della Tuscia.",
+      "immagine": "assets/images/tour/caprarola-bomarzo.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Caprarola and Bomarzo Monster Park",
+          "descrizione": "Villa Farnese and the statues in the Tuscia woods.",
+          "descrizione_completa": "Villa Farnese and the statues in the Tuscia woods."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "cerveteri",
+      "nome": "Cerveteri e la necropoli etrusca",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 5500,
+      "descrizione": "Le tombe degli Etruschi a poca distanza da Roma.",
+      "descrizione_completa": "Le tombe degli Etruschi a poca distanza da Roma.",
+      "immagine": "assets/images/tour/cerveteri.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Cerveteri Etruscan Necropolis",
+          "descrizione": "Etruscan tombs a short drive from Rome.",
+          "descrizione_completa": "Etruscan tombs a short drive from Rome."
+        }
+      }
     }
   ]
 }
