@@ -849,6 +849,63 @@
           "descrizione_completa": "Etruscan tombs a short drive from Rome."
         }
       }
+    },
+    {
+      "tipo": "digitale",
+      "id": "elicottero-roma",
+      "nome": "Volo privato in elicottero su Roma, 30 minuti",
+      "categoria": "tour",
+      "prezzo_centesimi": 62400,
+      "descrizione": "Roma vista dall’alto con un volo riservato a te, fino a 3 persone.",
+      "descrizione_completa": "Roma vista dall’alto con un volo riservato a te, fino a 3 persone.",
+      "immagine": "assets/images/tour/elicottero-roma.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Private Rome Helicopter Flight, 30 Minutes",
+          "descrizione": "Rome from above on a private flight for up to 3 people.",
+          "descrizione_completa": "Rome from above on a private flight for up to 3 people."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "elicottero-bracciano",
+      "nome": "Elicottero sul Lago di Bracciano, volo di gruppo",
+      "categoria": "tour",
+      "prezzo_centesimi": 29900,
+      "descrizione": "Trenta minuti tra Roma Urbe, il lago e il suo castello.",
+      "descrizione_completa": "Trenta minuti tra Roma Urbe, il lago e il suo castello.",
+      "immagine": "assets/images/tour/elicottero-bracciano.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Lake Bracciano Helicopter Group Flight",
+          "descrizione": "Thirty minutes from Rome Urbe to the lake and its castle.",
+          "descrizione_completa": "Thirty minutes from Rome Urbe to the lake and its castle."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "elicottero-castelli-tivoli",
+      "nome": "Grand tour in elicottero: Castelli Romani e Tivoli",
+      "categoria": "tour",
+      "prezzo_centesimi": 124800,
+      "descrizione": "Un’ora di volo privato tra laghi, borghi e Villa d’Este, fino a 3 persone.",
+      "descrizione_completa": "Un’ora di volo privato tra laghi, borghi e Villa d’Este, fino a 3 persone.",
+      "immagine": "assets/images/tour/elicottero-castelli-tivoli.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Helicopter Grand Tour: Castelli Romani and Tivoli",
+          "descrizione": "A one-hour private flight over lakes, villages and Villa d’Este, up to 3 people.",
+          "descrizione_completa": "A one-hour private flight over lakes, villages and Villa d’Este, up to 3 people."
+        }
+      }
     }
   ]
 }

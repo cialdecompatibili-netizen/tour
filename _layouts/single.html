@@ -64,7 +64,7 @@ PER CAMBIARE COSA COMPARE usa il front matter della pagina (header, share, relat
         {% assign sez = "tour,biglietti,escursioni,guide" | split: "," %}{% if sez contains page.collection and page.foto %}<figure class="post-cover"><img src="{{ page.foto | relative_url }}" alt="{{ page.title | escape }}"></figure>{% endif %}
         {% assign nz_p = site.data.catalogo.prodotti | where: "id", page.ref | first %}{% if nz_p and page.collection != "negozio" and sez contains page.collection %}
 <div id="negozio"><div class="nz-box nz-scheda nz-pp-info" data-id="{{ nz_p.id }}" data-nome="{{ nz_p.tr[page.lang].nome | default: nz_p.nome | escape }}" data-prezzo="{{ nz_p.prezzo_centesimi }}" data-tipo="digitale" data-periodo="">
-<p>{% if page.lang == "en" %}From, per person{% else %}Da, a persona{% endif %}</p><p class="nz-prezzo nz-pp-prezzo fw-bold"></p>
+<p>{% if page.per_gruppo %}{% if page.lang == "en" %}From, per group{% else %}Da, a gruppo{% endif %}{% else %}{% if page.lang == "en" %}From, per person{% else %}Da, a persona{% endif %}{% endif %}</p><p class="nz-prezzo nz-pp-prezzo fw-bold"></p>
 <div class="nz-pp-acq"><div class="nz-step"><button type="button" class="nz-stp" data-d="-1" aria-label="Meno">&minus;</button><input type="number" class="nz-qta" min="1" max="20" value="1" aria-label="Persone"><button type="button" class="nz-stp" data-d="1" aria-label="Più">+</button></div>
 <button type="button" class="btn btn-primary nz-add">Aggiungi al carrello</button><span class="nz-ok" aria-live="polite"></span></div></div></div>{% endif %}
         {% if page.collection == "posts" and page.header.teaser and page.header.image == nil and page.header.overlay_image == nil %}
