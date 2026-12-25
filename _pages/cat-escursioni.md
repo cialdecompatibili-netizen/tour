@@ -1,9 +1,9 @@
 ---
 layout: single
-ref: cat-novita
-title: "Novità"
-permalink: /blog/novita/
-categoria: "Novità"
+ref: cat-escursioni
+title: "Escursioni"
+permalink: /blog/escursioni/
+categoria: "Escursioni"
 author_profile: false
 classes: wide
 ---

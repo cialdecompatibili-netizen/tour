@@ -1,14 +1,18 @@
 [
   {
-    "nome": "blog",
-    "descrizione": "News, insights and behind the scenes"
+    "nome": "Tours",
+    "descrizione": "Guided visits in Rome."
+  },
+  {
+    "nome": "Tickets",
+    "descrizione": "Museum and monument entry."
+  },
+  {
+    "nome": "Day trips",
+    "descrizione": "Day trips from Rome."
   },
   {
     "nome": "Guides",
-    "descrizione": "Step-by-step instructions, explained simply."
-  },
-  {
-    "nome": "News",
-    "descrizione": "Updates and news from the site."
+    "descrizione": "Tips before you go."
   }
 ]

@@ -1,14 +1,18 @@
 [
   {
-    "nome": "blog",
-    "descrizione": "Novita', approfondimenti e dietro le quinte"
+    "nome": "Tour",
+    "descrizione": "Visite guidate a Roma."
+  },
+  {
+    "nome": "Biglietti",
+    "descrizione": "Ingressi per musei e monumenti."
+  },
+  {
+    "nome": "Escursioni",
+    "descrizione": "Gite in giornata fuori Roma."
   },
   {
     "nome": "Guide",
-    "descrizione": "Istruzioni passo passo, spiegate semplici."
-  },
-  {
-    "nome": "Novità",
-    "descrizione": "Aggiornamenti e notizie dal sito."
+    "descrizione": "Consigli prima di partire."
   }
 ]

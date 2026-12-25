@@ -4,7 +4,7 @@
 :root{--gc-ink:#0e1116;--gc-mut:#56606b;--gc-acc:#a8442a;--gc-acc-s:#f8f0ee;--gc-soft:#f5f6fa;--gc-line:#e6e8ee;--gc-head:'Space Grotesk','Inter',system-ui,sans-serif;--gc-sans:'Inter',system-ui,sans-serif}
 .gc{font-family:var(--gc-sans);color:var(--gc-ink)}
 .gc *{box-sizing:border-box}
-.gc-wrap{max-width:1180px;margin:0 auto;padding:0 1.5rem}
+.gc-wrap{max-width:var(--nz-wrap-max,1360px);margin:0 auto;padding:0 var(--nz-wrap-pad,1rem)}
 .gc-sec{padding:clamp(3rem,7vw,5.5rem) 0;background:#fff}
 .gc-soft{background:var(--gc-soft)}
 .gc-eyebrow{font:600 .78rem var(--gc-sans);letter-spacing:.18em;text-transform:uppercase;color:var(--gc-acc);margin:0 0 1rem}
