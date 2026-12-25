@@ -662,44 +662,6 @@
     },
     {
       "tipo": "digitale",
-      "id": "corso-di-pasta",
-      "nome": "Corso di pasta fresca a Roma",
-      "categoria": "tour",
-      "prezzo_centesimi": 6500,
-      "descrizione": "Impasti, tiri la sfoglia e poi mangi quello che hai preparato.",
-      "descrizione_completa": "Impasti, tiri la sfoglia e poi mangi quello che hai preparato.",
-      "immagine": "assets/images/tour/corso-di-pasta.jpg",
-      "icona": "🎟",
-      "visibile": true,
-      "tr": {
-        "en": {
-          "nome": "Pasta Making Class in Rome",
-          "descrizione": "Knead, roll and then eat what you made.",
-          "descrizione_completa": "Knead, roll and then eat what you made."
-        }
-      }
-    },
-    {
-      "tipo": "digitale",
-      "id": "corso-gelato",
-      "nome": "Laboratorio di gelato artigianale",
-      "categoria": "tour",
-      "prezzo_centesimi": 4500,
-      "descrizione": "Scopri come nasce un buon gelato, con assaggio finale.",
-      "descrizione_completa": "Scopri come nasce un buon gelato, con assaggio finale.",
-      "immagine": "assets/images/tour/corso-gelato.jpg",
-      "icona": "🎟",
-      "visibile": true,
-      "tr": {
-        "en": {
-          "nome": "Gelato Making Class",
-          "descrizione": "See how good gelato is made, with a tasting.",
-          "descrizione_completa": "See how good gelato is made, with a tasting."
-        }
-      }
-    },
-    {
-      "tipo": "digitale",
       "id": "mercato-street-food",
       "nome": "Mercato Trionfale e street food",
       "categoria": "tour",
