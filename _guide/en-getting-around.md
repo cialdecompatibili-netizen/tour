@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Getting Around Rome"
-description: "Walk the centre, then use metro, bus and tram."
+description: "Best in the centre."
 foto: "/assets/images/tour/come-muoversi.jpg"
 ordine: 3
 in_home: true
@@ -13,6 +13,12 @@ tr: tradotto
 header:
   teaser: /assets/images/tour/come-muoversi.jpg
 ---
-Walk the centre, then use metro, bus and tram.
+## On foot
+Best in the centre.
 
-<small>Photo: [Smiley.toerist, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Rome_tram_2001_1.jpg)</small>
+## Metro and bus
+The metro reaches the Colosseum and Vatican.
+
+## Airports
+Train or bus from Fiumicino, bus from Ciampino.
+

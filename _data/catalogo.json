@@ -2,12 +2,32 @@
   "_nota": "Catalogo dello shop (serve solo con ecommerce: true in _config.yml). Prezzi in CENTESIMI. Ogni prodotto/categoria ha anche una pagina in _negozio/ (layout negozio-prodotto con pid=<id>, negozio-categoria con cid=<id>). L'id categoria e' riservato. tipo: digitale (niente spedizione) o fisico. visibile:false nasconde senza cancellare. TRADUZIONI: ogni categoria/prodotto puo' avere \"tr\": {\"en\": {\"nome\": \"...\", \"descrizione\": \"...\", \"descrizione_completa\": \"...\"}}; campo mancante = si usa l'italiano.",
   "categorie": [
     {
-      "nome": "Esempio",
-      "id": "esempio",
-      "icona": "🛍️",
+      "nome": "Tour",
+      "id": "tour",
+      "icona": "🏛",
       "tr": {
         "en": {
-          "nome": "Example"
+          "nome": "Tours"
+        }
+      }
+    },
+    {
+      "nome": "Biglietti",
+      "id": "biglietti",
+      "icona": "🏛",
+      "tr": {
+        "en": {
+          "nome": "Tickets"
+        }
+      }
+    },
+    {
+      "nome": "Escursioni",
+      "id": "escursioni",
+      "icona": "🏛",
+      "tr": {
+        "en": {
+          "nome": "Day trips"
         }
       }
     }
@@ -15,20 +35,286 @@
   "prodotti": [
     {
       "tipo": "digitale",
-      "id": "prodotto-esempio",
-      "nome": "Prodotto di esempio",
-      "categoria": "esempio",
-      "prezzo_centesimi": 1000,
-      "descrizione": "Descrizione breve del prodotto di esempio.",
-      "descrizione_completa": "Descrizione completa del prodotto.\nOgni riga diventa un paragrafo.",
-      "immagine": "",
-      "icona": "🛍️",
+      "id": "colosseo-e-fori",
+      "nome": "Tour Colosseo, Foro Romano e Palatino",
+      "categoria": "tour",
+      "prezzo_centesimi": 5500,
+      "descrizione": "Tre ore nel cuore di Roma antica, con una guida che ti spiega cosa stai guardando.",
+      "descrizione_completa": "Tre ore nel cuore di Roma antica, con una guida che ti spiega cosa stai guardando.",
+      "immagine": "assets/images/tour/colosseo-e-fori.jpg",
+      "icona": "🎟",
       "visibile": true,
       "tr": {
         "en": {
-          "nome": "Example product",
-          "descrizione": "Short description of the example product.",
-          "descrizione_completa": "Full description of the product.\nEach line becomes a paragraph."
+          "nome": "Colosseum, Forum and Palatine Tour",
+          "descrizione": "Three hours in the heart of ancient Rome, with a guide who explains what you see.",
+          "descrizione_completa": "Three hours in the heart of ancient Rome, with a guide who explains what you see."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "vaticano",
+      "nome": "Tour Musei Vaticani e Cappella Sistina",
+      "categoria": "tour",
+      "prezzo_centesimi": 6500,
+      "descrizione": "I capolavori dei Musei in un percorso ordinato, fino alla volta di Michelangelo.",
+      "descrizione_completa": "I capolavori dei Musei in un percorso ordinato, fino alla volta di Michelangelo.",
+      "immagine": "assets/images/tour/vaticano.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Vatican Museums and Sistine Chapel Tour",
+          "descrizione": "The highlights of the Museums in a clear route, up to Michelangelo’s ceiling.",
+          "descrizione_completa": "The highlights of the Museums in a clear route, up to Michelangelo’s ceiling."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "roma-di-notte",
+      "nome": "Roma di notte a piedi",
+      "categoria": "tour",
+      "prezzo_centesimi": 3000,
+      "descrizione": "Fontane e piazze illuminate, quando il centro respira.",
+      "descrizione_completa": "Fontane e piazze illuminate, quando il centro respira.",
+      "immagine": "assets/images/tour/roma-di-notte.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Rome by Night Walk",
+          "descrizione": "Lit fountains and squares, when the centre slows down.",
+          "descrizione_completa": "Lit fountains and squares, when the centre slows down."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "trastevere",
+      "nome": "Passeggiata a Trastevere",
+      "categoria": "tour",
+      "prezzo_centesimi": 3500,
+      "descrizione": "Vicoli, piazze e storie di uno dei rioni più amati.",
+      "descrizione_completa": "Vicoli, piazze e storie di uno dei rioni più amati.",
+      "immagine": "assets/images/tour/trastevere.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Trastevere Walk",
+          "descrizione": "Lanes, squares and stories from one of the best-loved districts.",
+          "descrizione_completa": "Lanes, squares and stories from one of the best-loved districts."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "biglietti-colosseo",
+      "nome": "Biglietto Colosseo, Foro e Palatino",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 2400,
+      "descrizione": "Scegli giorno e orario e arrivi con l’ingresso già organizzato.",
+      "descrizione_completa": "Scegli giorno e orario e arrivi con l’ingresso già organizzato.",
+      "immagine": "assets/images/tour/biglietti-colosseo.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Colosseum, Forum and Palatine Ticket",
+          "descrizione": "Pick day and time and arrive with your entry arranged.",
+          "descrizione_completa": "Pick day and time and arrive with your entry arranged."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "biglietti-musei-vaticani",
+      "nome": "Biglietto Musei Vaticani e Cappella Sistina",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 2900,
+      "descrizione": "Ingresso su prenotazione per visitare con i tuoi tempi.",
+      "descrizione_completa": "Ingresso su prenotazione per visitare con i tuoi tempi.",
+      "immagine": "assets/images/tour/biglietti-musei-vaticani.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Vatican Museums and Sistine Chapel Ticket",
+          "descrizione": "Timed entry to visit at your own pace.",
+          "descrizione_completa": "Timed entry to visit at your own pace."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "galleria-borghese",
+      "nome": "Biglietto Galleria Borghese",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 2500,
+      "descrizione": "Bernini, Caravaggio e Canova in una villa a numero chiuso.",
+      "descrizione_completa": "Bernini, Caravaggio e Canova in una villa a numero chiuso.",
+      "immagine": "assets/images/tour/galleria-borghese.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Borghese Gallery Ticket",
+          "descrizione": "Bernini, Caravaggio and Canova in a villa with limited entry.",
+          "descrizione_completa": "Bernini, Caravaggio and Canova in a villa with limited entry."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "castel-sant-angelo",
+      "nome": "Biglietto Castel Sant’Angelo",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 2000,
+      "descrizione": "Da mausoleo di Adriano a fortezza dei papi, con vista su Roma.",
+      "descrizione_completa": "Da mausoleo di Adriano a fortezza dei papi, con vista su Roma.",
+      "immagine": "assets/images/tour/castel-sant-angelo.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Castel Sant’Angelo Ticket",
+          "descrizione": "From Hadrian’s tomb to papal fortress, with views over Rome.",
+          "descrizione_completa": "From Hadrian’s tomb to papal fortress, with views over Rome."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "pantheon",
+      "nome": "Biglietto Pantheon",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 900,
+      "descrizione": "La cupola che da quasi duemila anni lascia tutti con il naso all’insù.",
+      "descrizione_completa": "La cupola che da quasi duemila anni lascia tutti con il naso all’insù.",
+      "immagine": "assets/images/tour/roma-di-notte.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Pantheon Ticket",
+          "descrizione": "The dome that has had visitors looking up for nearly two thousand years.",
+          "descrizione_completa": "The dome that has had visitors looking up for nearly two thousand years."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "terme-di-caracalla",
+      "nome": "Biglietto Terme di Caracalla",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 1500,
+      "descrizione": "Le grandi terme imperiali, tra muri altissimi e mosaici.",
+      "descrizione_completa": "Le grandi terme imperiali, tra muri altissimi e mosaici.",
+      "immagine": "assets/images/tour/ostia-antica.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Baths of Caracalla Ticket",
+          "descrizione": "The great imperial baths, with towering walls and mosaics.",
+          "descrizione_completa": "The great imperial baths, with towering walls and mosaics."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "tivoli",
+      "nome": "Tivoli: Villa d’Este e Villa Adriana",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 6900,
+      "descrizione": "Fontane rinascimentali e la residenza di un imperatore, in una giornata.",
+      "descrizione_completa": "Fontane rinascimentali e la residenza di un imperatore, in una giornata.",
+      "immagine": "assets/images/tour/tivoli.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Tivoli: Villa d’Este and Hadrian’s Villa",
+          "descrizione": "Renaissance fountains and an emperor’s residence in one day.",
+          "descrizione_completa": "Renaissance fountains and an emperor’s residence in one day."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "ostia-antica",
+      "nome": "Ostia Antica: l’antico porto di Roma",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 4900,
+      "descrizione": "Strade, case e mosaici di una città romana, a breve distanza dal centro.",
+      "descrizione_completa": "Strade, case e mosaici di una città romana, a breve distanza dal centro.",
+      "immagine": "assets/images/tour/ostia-antica.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Ostia Antica: Rome’s Ancient Port",
+          "descrizione": "Streets, homes and mosaics of a Roman town close to the city.",
+          "descrizione_completa": "Streets, homes and mosaics of a Roman town close to the city."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "castelli-romani",
+      "nome": "Castelli Romani: borghi, lago e tavola",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 5900,
+      "descrizione": "Mezza giornata sui colli, tra Castel Gandolfo, Frascati e il lago Albano.",
+      "descrizione_completa": "Mezza giornata sui colli, tra Castel Gandolfo, Frascati e il lago Albano.",
+      "immagine": "assets/images/tour/castelli-romani.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Castelli Romani: Villages, Lake and Food",
+          "descrizione": "Half a day in the hills: Castel Gandolfo, Frascati and Lake Albano.",
+          "descrizione_completa": "Half a day in the hills: Castel Gandolfo, Frascati and Lake Albano."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "pompei",
+      "nome": "Pompei in giornata da Roma",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 11900,
+      "descrizione": "La città fermata dal Vesuvio nel 79 d.C., con partenza e ritorno a Roma.",
+      "descrizione_completa": "La città fermata dal Vesuvio nel 79 d.C., con partenza e ritorno a Roma.",
+      "immagine": "assets/images/tour/ostia-antica.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Pompeii Day Trip from Rome",
+          "descrizione": "The town stopped by Vesuvius in AD 79, there and back from Rome.",
+          "descrizione_completa": "The town stopped by Vesuvius in AD 79, there and back from Rome."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "assisi",
+      "nome": "Assisi in giornata da Roma",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 8900,
+      "descrizione": "La basilica di San Francesco e un borgo di pietra in Umbria.",
+      "descrizione_completa": "La basilica di San Francesco e un borgo di pietra in Umbria.",
+      "immagine": "assets/images/tour/vaticano.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Assisi Day Trip from Rome",
+          "descrizione": "St Francis’ Basilica and a stone hill town in Umbria.",
+          "descrizione_completa": "St Francis’ Basilica and a stone hill town in Umbria."
         }
       }
     }

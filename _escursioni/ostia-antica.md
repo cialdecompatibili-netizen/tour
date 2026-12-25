@@ -1,17 +1,27 @@
 ---
 layout: single
-title: "Ostia Antica"
-description: "Scavi e mosaici dell’antico porto di Roma."
+title: "Ostia Antica: l’antico porto di Roma"
+description: "Strade, case e mosaici di una città romana, a breve distanza dal centro."
 foto: "/assets/images/tour/ostia-antica.jpg"
-ordine: 2
+ordine: 12
 in_home: true
 ref: ostia-antica
 permalink: /escursioni/ostia-antica/
 header:
   teaser: /assets/images/tour/ostia-antica.jpg
 ---
-Scavi e mosaici dell’antico porto di Roma.
+Strade, case e mosaici di una città romana, a breve distanza dal centro.
 
-[Chiedi disponibilità]({{ "/contatti/" | relative_url }})
+## Cosa vedrai
+- Teatro
+- Piazzale delle Corporazioni
+- Terme di Nettuno
 
-<small>Foto: [Livioandronico2013, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Panoramica_Teatro_di_Ostia.jpg)</small>
+## Cosa comprende
+Trasporto e accompagnatore.
+
+## Da sapere
+Porta acqua e cappello d’estate.
+
+## Come funziona
+Aggiungi al carrello e invia la richiesta: ora non paghi nulla. Ti confermiamo disponibilità e prezzo finale.

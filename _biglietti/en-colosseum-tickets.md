@@ -1,9 +1,9 @@
 ---
 layout: single
-title: "Colosseum Tickets"
-description: "Advance booking with your choice of date and time."
+title: "Colosseum, Forum and Palatine Ticket"
+description: "Pick day and time and arrive with your entry arranged."
 foto: "/assets/images/tour/biglietti-colosseo.jpg"
-ordine: 1
+ordine: 5
 in_home: true
 ref: biglietti-colosseo
 permalink: /en/tickets/colosseum-tickets/
@@ -13,8 +13,18 @@ tr: tradotto
 header:
   teaser: /assets/images/tour/biglietti-colosseo.jpg
 ---
-Advance booking with your choice of date and time.
+Pick day and time and arrive with your entry arranged.
 
-[Ask availability]({{ "/en/contact/" | relative_url }})
+## What you will see
+- Colosseum
+- Roman Forum
+- Palatine Hill
 
-<small>Photo: [Erik Drost, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Colosseum_Arena_(5986632567).jpg)</small>
+## What is included
+Timed entry.
+
+## Good to know
+Tickets are personal: bring ID.
+
+## How it works
+Add to cart and send your request: you pay nothing now. We confirm availability and final price.

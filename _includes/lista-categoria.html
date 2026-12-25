@@ -103,6 +103,7 @@ NON toccare: gli attributi data-pg* abilitano la paginazione del sito (assets/js
         <a class="cl-title" href="{{ p.url | relative_url }}">{{ p.title }}</a>
         <div class="cl-ex">{{ p.description | default: p.excerpt | strip_html | strip_newlines | truncate: 220 }}</div>
         {% unless coll %}<div class="cl-meta">{% if L == "en" %}{{ mesi[m] }} {{ p.date | date: "%-d, %Y" }}{% else %}{{ p.date | date: "%-d" }} {{ mesi[m] }} {{ p.date | date: "%Y" }}{% endif %} · {{ p.content | number_of_words | divided_by: 200 | plus: 1 }} {{ t_min }}</div>{% endunless %}
+        {% if coll %}{% assign pr = site.data.catalogo.prodotti | where: "id", p.ref | first %}{% if pr %}<strong>{% if L == "en" %}From{% else %}Da{% endif %} € {{ pr.prezzo_centesimi | divided_by: 100 }}</strong>{% endif %}{% endif %}
         <a class="cl-more" href="{{ p.url | relative_url }}">{% if coll %}{% if L == "en" %}Details{% else %}Scopri{% endif %}{% else %}{{ t_read }}{% endif %} &rarr;</a>
       </div>
     </li>

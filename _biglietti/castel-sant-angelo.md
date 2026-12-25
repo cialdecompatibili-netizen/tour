@@ -1,17 +1,27 @@
 ---
 layout: single
-title: "Biglietti Castel Sant’Angelo"
-description: "Museo e terrazza con vista su Roma."
+title: "Biglietto Castel Sant’Angelo"
+description: "Da mausoleo di Adriano a fortezza dei papi, con vista su Roma."
 foto: "/assets/images/tour/castel-sant-angelo.jpg"
-ordine: 4
+ordine: 8
 in_home: true
 ref: castel-sant-angelo
 permalink: /biglietti/castel-sant-angelo/
 header:
   teaser: /assets/images/tour/castel-sant-angelo.jpg
 ---
-Museo e terrazza con vista su Roma.
+Da mausoleo di Adriano a fortezza dei papi, con vista su Roma.
 
-[Chiedi disponibilità]({{ "/contatti/" | relative_url }})
+## Cosa vedrai
+- Rampa elicoidale
+- Appartamenti papali
+- Terrazza dell’Angelo
 
-<small>Foto: [Andreas Tille, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:RomaCastelSantAngelo.jpg)</small>
+## Cosa comprende
+Ingresso su prenotazione.
+
+## Da sapere
+Ci sono scale e rampe.
+
+## Come funziona
+Aggiungi al carrello e invia la richiesta: ora non paghi nulla. Ti confermiamo disponibilità e prezzo finale.

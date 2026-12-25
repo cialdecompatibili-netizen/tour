@@ -1,9 +1,9 @@
 ---
 layout: single
-title: "Vatican Museums Tickets"
-description: "Advance booking for the museums and Sistine Chapel."
+title: "Vatican Museums and Sistine Chapel Ticket"
+description: "Timed entry to visit at your own pace."
 foto: "/assets/images/tour/biglietti-musei-vaticani.jpg"
-ordine: 2
+ordine: 6
 in_home: true
 ref: biglietti-musei-vaticani
 permalink: /en/tickets/vatican-museums-tickets/
@@ -13,8 +13,18 @@ tr: tradotto
 header:
   teaser: /assets/images/tour/biglietti-musei-vaticani.jpg
 ---
-Advance booking for the museums and Sistine Chapel.
+Timed entry to visit at your own pace.
 
-[Ask availability]({{ "/en/contact/" | relative_url }})
+## What you will see
+- Vatican Museums
+- Sistine Chapel
+- Pinecone Courtyard
 
-<small>Photo: [Alvesgaspar, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Galleria_delle_carte_geografiche_(Vatican_Museums)_September_2015-5.jpg)</small>
+## What is included
+Timed entry.
+
+## Good to know
+Shoulders and knees must be covered.
+
+## How it works
+Add to cart and send your request: you pay nothing now. We confirm availability and final price.

@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Come muoversi a Roma"
-description: "A piedi in centro, poi metro, autobus e tram."
+description: "In centro è il modo più comodo."
 foto: "/assets/images/tour/come-muoversi.jpg"
 ordine: 3
 in_home: true
@@ -10,6 +10,12 @@ permalink: /guide/come-muoversi/
 header:
   teaser: /assets/images/tour/come-muoversi.jpg
 ---
-A piedi in centro, poi metro, autobus e tram.
+## A piedi
+In centro è il modo più comodo.
 
-<small>Foto: [Smiley.toerist, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Rome_tram_2001_1.jpg)</small>
+## Metro e bus
+La metro serve Colosseo e Vaticano.
+
+## Dagli aeroporti
+Da Fiumicino treno o bus, da Ciampino bus.
+

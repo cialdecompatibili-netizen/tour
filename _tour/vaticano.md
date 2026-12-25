@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "Tour Vaticano e San Pietro"
-description: "Musei Vaticani, Cappella Sistina e Basilica di San Pietro."
+title: "Tour Musei Vaticani e Cappella Sistina"
+description: "I capolavori dei Musei in un percorso ordinato, fino alla volta di Michelangelo."
 foto: "/assets/images/tour/vaticano.jpg"
 ordine: 2
 in_home: true
@@ -10,8 +10,18 @@ permalink: /tour/vaticano/
 header:
   teaser: /assets/images/tour/vaticano.jpg
 ---
-Musei Vaticani, Cappella Sistina e Basilica di San Pietro.
+I capolavori dei Musei in un percorso ordinato, fino alla volta di Michelangelo.
 
-[Chiedi disponibilità]({{ "/contatti/" | relative_url }})
+## Cosa vedrai
+- Galleria delle Carte Geografiche
+- Stanze di Raffaello
+- Cappella Sistina
 
-<small>Foto: [Alvesgaspar, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg)</small>
+## Cosa comprende
+Guida e assistenza alla prenotazione.
+
+## Da sapere
+Spalle e ginocchia coperte.
+
+## Come funziona
+Aggiungi al carrello e invia la richiesta: ora non paghi nulla. Ti confermiamo disponibilità e prezzo finale.

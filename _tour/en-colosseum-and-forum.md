@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "Colosseum and Forum Tour"
-description: "The amphitheatre, Roman Forum and Palatine Hill in one route."
+title: "Colosseum, Forum and Palatine Tour"
+description: "Three hours in the heart of ancient Rome, with a guide who explains what you see."
 foto: "/assets/images/tour/colosseo-e-fori.jpg"
 ordine: 1
 in_home: true
@@ -13,8 +13,18 @@ tr: tradotto
 header:
   teaser: /assets/images/tour/colosseo-e-fori.jpg
 ---
-The amphitheatre, Roman Forum and Palatine Hill in one route.
+Three hours in the heart of ancient Rome, with a guide who explains what you see.
 
-[Ask availability]({{ "/en/contact/" | relative_url }})
+## What you will see
+- The Colosseum
+- Via Sacra and the Forum
+- Palatine Hill
 
-<small>Photo: [Diliff, CC BY-SA 2.5](https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg)</small>
+## What is included
+Guide and booking help.
+
+## Good to know
+Wear comfortable shoes and bring ID.
+
+## How it works
+Add to cart and send your request: you pay nothing now. We confirm availability and final price.

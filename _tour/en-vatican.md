@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "Vatican and St Peter’s Tour"
-description: "Vatican Museums, Sistine Chapel and St Peter’s Basilica."
+title: "Vatican Museums and Sistine Chapel Tour"
+description: "The highlights of the Museums in a clear route, up to Michelangelo’s ceiling."
 foto: "/assets/images/tour/vaticano.jpg"
 ordine: 2
 in_home: true
@@ -13,8 +13,18 @@ tr: tradotto
 header:
   teaser: /assets/images/tour/vaticano.jpg
 ---
-Vatican Museums, Sistine Chapel and St Peter’s Basilica.
+The highlights of the Museums in a clear route, up to Michelangelo’s ceiling.
 
-[Ask availability]({{ "/en/contact/" | relative_url }})
+## What you will see
+- Gallery of Maps
+- Raphael Rooms
+- Sistine Chapel
 
-<small>Photo: [Alvesgaspar, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg)</small>
+## What is included
+Guide and booking help.
+
+## Good to know
+Shoulders and knees must be covered.
+
+## How it works
+Add to cart and send your request: you pay nothing now. We confirm availability and final price.

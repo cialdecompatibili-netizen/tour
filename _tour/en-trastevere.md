@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Trastevere Walk"
-description: "Lanes, squares and shops in one of the liveliest districts."
+description: "Lanes, squares and stories from one of the best-loved districts."
 foto: "/assets/images/tour/trastevere.jpg"
 ordine: 4
 in_home: true
@@ -13,8 +13,18 @@ tr: tradotto
 header:
   teaser: /assets/images/tour/trastevere.jpg
 ---
-Lanes, squares and shops in one of the liveliest districts.
+Lanes, squares and stories from one of the best-loved districts.
 
-[Ask availability]({{ "/en/contact/" | relative_url }})
+## What you will see
+- Santa Maria in Trastevere
+- Old lanes
+- Local shops
 
-<small>Photo: [Smiley.toerist, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Rome_tram_2001_1.jpg)</small>
+## What is included
+Guide and booking help.
+
+## Good to know
+Food and drinks not included.
+
+## How it works
+Add to cart and send your request: you pay nothing now. We confirm availability and final price.

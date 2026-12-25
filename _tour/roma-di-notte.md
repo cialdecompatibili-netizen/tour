@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "Roma di notte"
-description: "Fontana di Trevi, Pantheon e Piazza Navona illuminati."
+title: "Roma di notte a piedi"
+description: "Fontane e piazze illuminate, quando il centro respira."
 foto: "/assets/images/tour/roma-di-notte.jpg"
 ordine: 3
 in_home: true
@@ -10,8 +10,18 @@ permalink: /tour/roma-di-notte/
 header:
   teaser: /assets/images/tour/roma-di-notte.jpg
 ---
-Fontana di Trevi, Pantheon e Piazza Navona illuminati.
+Fontane e piazze illuminate, quando il centro respira.
 
-[Chiedi disponibilità]({{ "/contatti/" | relative_url }})
+## Cosa vedrai
+- Fontana di Trevi
+- Pantheon
+- Piazza Navona
 
-<small>Foto: [Livioandronico2013, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Trevi_Fountain_HD.jpg)</small>
+## Cosa comprende
+Guida e assistenza alla prenotazione.
+
+## Da sapere
+Percorso a piedi di circa due ore.
+
+## Come funziona
+Aggiungi al carrello e invia la richiesta: ora non paghi nulla. Ti confermiamo disponibilità e prezzo finale.

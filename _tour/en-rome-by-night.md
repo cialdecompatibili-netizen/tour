@@ -1,7 +1,7 @@
 ---
 layout: single
-title: "Rome by Night"
-description: "Trevi Fountain, Pantheon and Piazza Navona lit up."
+title: "Rome by Night Walk"
+description: "Lit fountains and squares, when the centre slows down."
 foto: "/assets/images/tour/roma-di-notte.jpg"
 ordine: 3
 in_home: true
@@ -13,8 +13,18 @@ tr: tradotto
 header:
   teaser: /assets/images/tour/roma-di-notte.jpg
 ---
-Trevi Fountain, Pantheon and Piazza Navona lit up.
+Lit fountains and squares, when the centre slows down.
 
-[Ask availability]({{ "/en/contact/" | relative_url }})
+## What you will see
+- Trevi Fountain
+- Pantheon
+- Piazza Navona
 
-<small>Photo: [Livioandronico2013, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Trevi_Fountain_HD.jpg)</small>
+## What is included
+Guide and booking help.
+
+## Good to know
+A walk of about two hours.
+
+## How it works
+Add to cart and send your request: you pay nothing now. We confirm availability and final price.
