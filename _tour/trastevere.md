@@ -25,3 +25,5 @@ Cibo e bevande non compresi.
 
 ## Come funziona
 Aggiungi al carrello e invia la richiesta: ora non paghi nulla. Ti confermiamo disponibilità e prezzo finale.
+
+<small>Foto: [Smiley.toerist, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Rome_tram_2001_1.jpg)</small>

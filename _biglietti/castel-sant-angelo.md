@@ -25,3 +25,5 @@ Ci sono scale e rampe.
 
 ## Come funziona
 Aggiungi al carrello e invia la richiesta: ora non paghi nulla. Ti confermiamo disponibilità e prezzo finale.
+
+<small>Foto: [Andreas Tille, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:RomaCastelSantAngelo.jpg)</small>

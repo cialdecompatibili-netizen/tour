@@ -28,3 +28,5 @@ Lunch and tastings not included.
 
 ## How it works
 Add to cart and send your request: you pay nothing now. We confirm availability and final price.
+
+<small>Photo: [Richard Wilson, Public domain](https://commons.wikimedia.org/wiki/File:Richard_Wilson_(1713-1714-1782)_-_Lake_Albano_and_Castel_Gandolfo_-_1920P8_-_Birmingham_Museums_Trust.jpg)</small>

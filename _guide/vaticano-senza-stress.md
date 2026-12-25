@@ -19,3 +19,4 @@ Spalle e ginocchia coperte.
 ## Quanto tempo
 Calcola almeno tre ore.
 
+<small>Foto: [Alvesgaspar, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg)</small>

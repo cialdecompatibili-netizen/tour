@@ -28,3 +28,5 @@ Tickets are personal: bring ID.
 
 ## How it works
 Add to cart and send your request: you pay nothing now. We confirm availability and final price.
+
+<small>Photo: [Erik Drost, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Colosseum_Arena_(5986632567).jpg)</small>

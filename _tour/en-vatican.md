@@ -28,3 +28,5 @@ Shoulders and knees must be covered.
 
 ## How it works
 Add to cart and send your request: you pay nothing now. We confirm availability and final price.
+
+<small>Photo: [Alvesgaspar, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg)</small>

@@ -193,7 +193,7 @@
       "prezzo_centesimi": 900,
       "descrizione": "La cupola che da quasi duemila anni lascia tutti con il naso all’insù.",
       "descrizione_completa": "La cupola che da quasi duemila anni lascia tutti con il naso all’insù.",
-      "immagine": "assets/images/tour/roma-di-notte.jpg",
+      "immagine": "assets/images/tour/pantheon.jpg",
       "icona": "🎟",
       "visibile": true,
       "tr": {
@@ -288,7 +288,7 @@
       "prezzo_centesimi": 11900,
       "descrizione": "La città fermata dal Vesuvio nel 79 d.C., con partenza e ritorno a Roma.",
       "descrizione_completa": "La città fermata dal Vesuvio nel 79 d.C., con partenza e ritorno a Roma.",
-      "immagine": "assets/images/tour/ostia-antica.jpg",
+      "immagine": "assets/images/tour/pompei.jpg",
       "icona": "🎟",
       "visibile": true,
       "tr": {
@@ -307,7 +307,7 @@
       "prezzo_centesimi": 8900,
       "descrizione": "La basilica di San Francesco e un borgo di pietra in Umbria.",
       "descrizione_completa": "La basilica di San Francesco e un borgo di pietra in Umbria.",
-      "immagine": "assets/images/tour/vaticano.jpg",
+      "immagine": "assets/images/tour/assisi.jpg",
       "icona": "🎟",
       "visibile": true,
       "tr": {
@@ -315,6 +315,348 @@
           "nome": "Assisi Day Trip from Rome",
           "descrizione": "St Francis’ Basilica and a stone hill town in Umbria.",
           "descrizione_completa": "St Francis’ Basilica and a stone hill town in Umbria."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "free-tour-centro",
+      "nome": "Free tour del centro storico",
+      "categoria": "tour",
+      "prezzo_centesimi": 0,
+      "descrizione": "Il primo giro per orientarti: piazze, fontane e storie, con offerta libera alla fine.",
+      "descrizione_completa": "Il primo giro per orientarti: piazze, fontane e storie, con offerta libera alla fine.",
+      "immagine": "assets/images/tour/free-tour-centro.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Free Walking Tour of the Centre",
+          "descrizione": "Your first walk to get your bearings, with a tip at the end.",
+          "descrizione_completa": "Your first walk to get your bearings, with a tip at the end."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "golf-cart",
+      "nome": "Roma in golf cart",
+      "categoria": "tour",
+      "prezzo_centesimi": 7900,
+      "descrizione": "Il centro in poche ore senza stancarti, anche per chi cammina poco.",
+      "descrizione_completa": "Il centro in poche ore senza stancarti, anche per chi cammina poco.",
+      "immagine": "assets/images/tour/golf-cart.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Rome by Golf Cart",
+          "descrizione": "The centre in a few hours without tiring, great if walking is hard.",
+          "descrizione_completa": "The centre in a few hours without tiring, great if walking is hard."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "food-tour-trastevere",
+      "nome": "Food tour a Trastevere",
+      "categoria": "tour",
+      "prezzo_centesimi": 7500,
+      "descrizione": "Assaggi romani tra botteghe e trattorie, camminando nel rione.",
+      "descrizione_completa": "Assaggi romani tra botteghe e trattorie, camminando nel rione.",
+      "immagine": "assets/images/tour/food-tour-trastevere.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Trastevere Food Tour",
+          "descrizione": "Roman tastings in shops and trattorias as you walk the district.",
+          "descrizione_completa": "Roman tastings in shops and trattorias as you walk the district."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "colosseo-arena",
+      "nome": "Colosseo con accesso all’arena",
+      "categoria": "tour",
+      "prezzo_centesimi": 7500,
+      "descrizione": "Entri sul piano dove combattevano i gladiatori.",
+      "descrizione_completa": "Entri sul piano dove combattevano i gladiatori.",
+      "immagine": "assets/images/tour/colosseo-arena.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Colosseum with Arena Floor",
+          "descrizione": "Step onto the floor where gladiators fought.",
+          "descrizione_completa": "Step onto the floor where gladiators fought."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "san-pietro-cupola",
+      "nome": "Basilica di San Pietro e cupola",
+      "categoria": "tour",
+      "prezzo_centesimi": 4500,
+      "descrizione": "La basilica con la guida e Roma vista dall’alto.",
+      "descrizione_completa": "La basilica con la guida e Roma vista dall’alto.",
+      "immagine": "assets/images/tour/san-pietro-cupola.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "St Peter’s Basilica and Dome",
+          "descrizione": "The basilica with a guide and Rome seen from above.",
+          "descrizione_completa": "The basilica with a guide and Rome seen from above."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "roma-in-bici",
+      "nome": "Roma in bicicletta",
+      "categoria": "tour",
+      "prezzo_centesimi": 3900,
+      "descrizione": "Parchi, piazze e lungotevere pedalando in piccolo gruppo.",
+      "descrizione_completa": "Parchi, piazze e lungotevere pedalando in piccolo gruppo.",
+      "immagine": "assets/images/tour/roma-in-bici.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Rome by Bike",
+          "descrizione": "Parks, squares and the riverside on two wheels.",
+          "descrizione_completa": "Parks, squares and the riverside on two wheels."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "appia-catacombe",
+      "nome": "Appia Antica e catacombe",
+      "categoria": "tour",
+      "prezzo_centesimi": 5500,
+      "descrizione": "La strada romana più famosa e le gallerie sotterranee.",
+      "descrizione_completa": "La strada romana più famosa e le gallerie sotterranee.",
+      "immagine": "assets/images/tour/appia-catacombe.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Appian Way and Catacombs",
+          "descrizione": "The most famous Roman road and its underground galleries.",
+          "descrizione_completa": "The most famous Roman road and its underground galleries."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "bus-turistico",
+      "nome": "Bus turistico sali e scendi",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 2700,
+      "descrizione": "Un giro comodo tra le fermate principali, scendi dove vuoi.",
+      "descrizione_completa": "Un giro comodo tra le fermate principali, scendi dove vuoi.",
+      "immagine": "assets/images/tour/bus-turistico.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Hop-on Hop-off Bus",
+          "descrizione": "An easy loop: get off wherever you like.",
+          "descrizione_completa": "An easy loop: get off wherever you like."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "navetta-fiumicino",
+      "nome": "Navetta Fiumicino - Roma",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 700,
+      "descrizione": "Dall’aeroporto al centro con il posto richiesto in anticipo.",
+      "descrizione_completa": "Dall’aeroporto al centro con il posto richiesto in anticipo.",
+      "immagine": "assets/images/tour/navetta-fiumicino.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Fiumicino - Rome Shuttle",
+          "descrizione": "From the airport to the centre with a seat requested ahead.",
+          "descrizione_completa": "From the airport to the centre with a seat requested ahead."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "doria-pamphilj",
+      "nome": "Biglietto Galleria Doria Pamphilj",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 1600,
+      "descrizione": "Una collezione privata in un palazzo sul Corso.",
+      "descrizione_completa": "Una collezione privata in un palazzo sul Corso.",
+      "immagine": "assets/images/tour/doria-pamphilj.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Doria Pamphilj Gallery Ticket",
+          "descrizione": "A private collection in a palace on Via del Corso.",
+          "descrizione_completa": "A private collection in a palace on Via del Corso."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "cripta-cappuccini",
+      "nome": "Biglietto Cripta dei Cappuccini",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 1000,
+      "descrizione": "Un luogo insolito e silenzioso vicino a Via Veneto.",
+      "descrizione_completa": "Un luogo insolito e silenzioso vicino a Via Veneto.",
+      "immagine": "assets/images/tour/cripta-cappuccini.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Capuchin Crypt Ticket",
+          "descrizione": "An unusual, quiet place near Via Veneto.",
+          "descrizione_completa": "An unusual, quiet place near Via Veneto."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "opera-a-roma",
+      "nome": "Concerto d’opera a Roma",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 3500,
+      "descrizione": "Le arie più amate in una sala raccolta.",
+      "descrizione_completa": "Le arie più amate in una sala raccolta.",
+      "immagine": "assets/images/tour/opera-a-roma.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Opera Concert in Rome",
+          "descrizione": "Well-loved arias in an intimate hall.",
+          "descrizione_completa": "Well-loved arias in an intimate hall."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "stadio-olimpico",
+      "nome": "Visita allo Stadio Olimpico",
+      "categoria": "biglietti",
+      "prezzo_centesimi": 1800,
+      "descrizione": "Dietro le quinte dello stadio di Roma e Lazio.",
+      "descrizione_completa": "Dietro le quinte dello stadio di Roma e Lazio.",
+      "immagine": "assets/images/tour/stadio-olimpico.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Olympic Stadium Visit",
+          "descrizione": "Behind the scenes at the home of Roma and Lazio.",
+          "descrizione_completa": "Behind the scenes at the home of Roma and Lazio."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "firenze",
+      "nome": "Firenze in giornata da Roma",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 10900,
+      "descrizione": "Il Duomo, Ponte Vecchio e il Rinascimento in un giorno.",
+      "descrizione_completa": "Il Duomo, Ponte Vecchio e il Rinascimento in un giorno.",
+      "immagine": "assets/images/tour/firenze.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Florence Day Trip from Rome",
+          "descrizione": "The Duomo, Ponte Vecchio and the Renaissance in a day.",
+          "descrizione_completa": "The Duomo, Ponte Vecchio and the Renaissance in a day."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "napoli-pompei",
+      "nome": "Napoli e Pompei in un giorno",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 13500,
+      "descrizione": "Scavi al mattino, poi la città e la vera pizza.",
+      "descrizione_completa": "Scavi al mattino, poi la città e la vera pizza.",
+      "immagine": "assets/images/tour/napoli-pompei.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Naples and Pompeii in One Day",
+          "descrizione": "Ruins in the morning, then the city and real pizza.",
+          "descrizione_completa": "Ruins in the morning, then the city and real pizza."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "orvieto-civita",
+      "nome": "Orvieto e Civita di Bagnoregio",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 7900,
+      "descrizione": "Un duomo straordinario e il borgo sospeso sul tufo.",
+      "descrizione_completa": "Un duomo straordinario e il borgo sospeso sul tufo.",
+      "immagine": "assets/images/tour/orvieto-civita.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Orvieto and Civita di Bagnoregio",
+          "descrizione": "A stunning cathedral and a village perched on tuff.",
+          "descrizione_completa": "A stunning cathedral and a village perched on tuff."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "costiera-amalfitana",
+      "nome": "Costiera Amalfitana da Roma",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 13900,
+      "descrizione": "Curve sul mare, Positano e Amalfi.",
+      "descrizione_completa": "Curve sul mare, Positano e Amalfi.",
+      "immagine": "assets/images/tour/costiera-amalfitana.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Amalfi Coast from Rome",
+          "descrizione": "Sea views, Positano and Amalfi.",
+          "descrizione_completa": "Sea views, Positano and Amalfi."
+        }
+      }
+    },
+    {
+      "tipo": "digitale",
+      "id": "bracciano",
+      "nome": "Lago di Bracciano e castello",
+      "categoria": "escursioni",
+      "prezzo_centesimi": 5900,
+      "descrizione": "Mezza giornata tra il castello Odescalchi e il lago.",
+      "descrizione_completa": "Mezza giornata tra il castello Odescalchi e il lago.",
+      "immagine": "assets/images/tour/bracciano.jpg",
+      "icona": "🎟",
+      "visibile": true,
+      "tr": {
+        "en": {
+          "nome": "Lake Bracciano and Castle",
+          "descrizione": "Half a day between Odescalchi Castle and the lake.",
+          "descrizione_completa": "Half a day between Odescalchi Castle and the lake."
         }
       }
     }

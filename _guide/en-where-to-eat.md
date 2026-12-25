@@ -22,3 +22,4 @@ Testaccio for tradition, Trastevere for atmosphere.
 ## Tip
 Walk two streets away from the monuments.
 
+<small>Photo: [Javier Somoza, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg)</small>

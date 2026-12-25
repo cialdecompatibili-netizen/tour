@@ -22,3 +22,4 @@ Cover shoulders and knees.
 ## How long
 Allow at least three hours.
 
+<small>Photo: [Alvesgaspar, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg)</small>

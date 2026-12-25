@@ -22,3 +22,4 @@ Villa Borghese for a green break.
 ## Water
 Rome’s drinking fountains are everywhere.
 
+<small>Photo: [Alessio Damato, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Galleria_borghese_facade.jpg)</small>

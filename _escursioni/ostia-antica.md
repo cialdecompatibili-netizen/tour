@@ -25,3 +25,5 @@ Porta acqua e cappello d’estate.
 
 ## Come funziona
 Aggiungi al carrello e invia la richiesta: ora non paghi nulla. Ti confermiamo disponibilità e prezzo finale.
+
+<small>Foto: [Livioandronico2013, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Panoramica_Teatro_di_Ostia.jpg)</small>

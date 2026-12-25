@@ -28,3 +28,5 @@ Food and drinks not included.
 
 ## How it works
 Add to cart and send your request: you pay nothing now. We confirm availability and final price.
+
+<small>Photo: [Smiley.toerist, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Rome_tram_2001_1.jpg)</small>

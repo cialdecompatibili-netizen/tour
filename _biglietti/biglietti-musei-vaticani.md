@@ -25,3 +25,5 @@ Spalle e ginocchia coperte.
 
 ## Come funziona
 Aggiungi al carrello e invia la richiesta: ora non paghi nulla. Ti confermiamo disponibilità e prezzo finale.
+
+<small>Foto: [Alvesgaspar, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Galleria_delle_carte_geografiche_(Vatican_Museums)_September_2015-5.jpg)</small>

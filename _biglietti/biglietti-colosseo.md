@@ -25,3 +25,5 @@ Il biglietto è nominativo: serve un documento.
 
 ## Come funziona
 Aggiungi al carrello e invia la richiesta: ora non paghi nulla. Ti confermiamo disponibilità e prezzo finale.
+
+<small>Foto: [Erik Drost, CC BY 2.0](https://commons.wikimedia.org/wiki/File:Colosseum_Arena_(5986632567).jpg)</small>

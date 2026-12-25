@@ -25,3 +25,5 @@ Percorso a piedi di circa due ore.
 
 ## Come funziona
 Aggiungi al carrello e invia la richiesta: ora non paghi nulla. Ti confermiamo disponibilità e prezzo finale.
+
+<small>Foto: [Livioandronico2013, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Trevi_Fountain_HD.jpg)</small>

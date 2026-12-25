@@ -28,3 +28,5 @@ A walk of about two hours.
 
 ## How it works
 Add to cart and send your request: you pay nothing now. We confirm availability and final price.
+
+<small>Photo: [Livioandronico2013, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Trevi_Fountain_HD.jpg)</small>

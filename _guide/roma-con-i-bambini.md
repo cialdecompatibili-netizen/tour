@@ -19,3 +19,4 @@ Villa Borghese per una pausa nel verde.
 ## Acqua
 Le fontanelle di Roma sono ovunque.
 
+<small>Foto: [Alessio Damato, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Galleria_borghese_facade.jpg)</small>

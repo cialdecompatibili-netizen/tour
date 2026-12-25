@@ -22,3 +22,4 @@ The metro reaches the Colosseum and Vatican.
 ## Airports
 Train or bus from Fiumicino, bus from Ciampino.
 
+<small>Photo: [Smiley.toerist, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Rome_tram_2001_1.jpg)</small>

@@ -25,3 +25,5 @@ I posti sono pochi: chiedi con anticipo.
 
 ## Come funziona
 Aggiungi al carrello e invia la richiesta: ora non paghi nulla. Ti confermiamo disponibilità e prezzo finale.
+
+<small>Foto: [Alessio Damato, CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:Galleria_borghese_facade.jpg)</small>

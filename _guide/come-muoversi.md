@@ -19,3 +19,4 @@ La metro serve Colosseo e Vaticano.
 ## Dagli aeroporti
 Da Fiumicino treno o bus, da Ciampino bus.
 
+<small>Foto: [Smiley.toerist, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Rome_tram_2001_1.jpg)</small>

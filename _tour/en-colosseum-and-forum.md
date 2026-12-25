@@ -28,3 +28,5 @@ Wear comfortable shoes and bring ID.
 
 ## How it works
 Add to cart and send your request: you pay nothing now. We confirm availability and final price.
+
+<small>Photo: [Diliff, CC BY-SA 2.5](https://commons.wikimedia.org/wiki/File:Colosseum_in_Rome-April_2007-1-_copie_2B.jpg)</small>

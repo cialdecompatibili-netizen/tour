@@ -22,3 +22,4 @@ Vatican in the morning, Castel Sant’Angelo and Trastevere later.
 ## Day 3
 Colosseum, Forum and Palatine, then dinner in Testaccio.
 
+<small>Photo: [Livioandronico2013, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Panorama_of_Rome_view_from_Via_San_Lucio.jpg)</small>

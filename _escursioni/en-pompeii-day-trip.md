@@ -2,7 +2,7 @@
 layout: single
 title: "Pompeii Day Trip from Rome"
 description: "The town stopped by Vesuvius in AD 79, there and back from Rome."
-foto: "/assets/images/tour/ostia-antica.jpg"
+foto: "/assets/images/tour/pompei.jpg"
 ordine: 14
 in_home: true
 ref: pompei
@@ -11,7 +11,7 @@ lang: en
 locale: en
 tr: tradotto
 header:
-  teaser: /assets/images/tour/ostia-antica.jpg
+  teaser: /assets/images/tour/pompei.jpg
 ---
 The town stopped by Vesuvius in AD 79, there and back from Rome.
 
@@ -28,3 +28,5 @@ A long day, about 12 hours.
 
 ## How it works
 Add to cart and send your request: you pay nothing now. We confirm availability and final price.
+
+<small>Photo: [Commonists, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Forum_(Pompeii)_and_the_Vesuvio.jpg)</small>

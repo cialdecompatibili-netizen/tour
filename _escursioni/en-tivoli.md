@@ -28,3 +28,5 @@ Lots of walking and steps.
 
 ## How it works
 Add to cart and send your request: you pay nothing now. We confirm availability and final price.
+
+<small>Photo: [Livioandronico2013, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Fresco_of_%22banquet_of_the_gods%22_in_Villa_d%27Este_(Tivoli).jpg)</small>

@@ -19,3 +19,4 @@ Testaccio per la tradizione, Trastevere per l’atmosfera.
 ## Un consiglio
 Allontanati di due strade dai monumenti.
 
+<small>Foto: [Javier Somoza, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg)</small>
