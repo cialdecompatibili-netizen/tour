@@ -392,3 +392,10 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
   padding-right: var(--nz-wrap-pad) !important;
   box-sizing: border-box !important;
 }
+
+/* Colonna destra: foto grande dell'assistente */
+@media (min-width: 64em){
+  .sidebar .author__avatar{display:block;width:100%;margin-bottom:.8rem}
+  .sidebar .author__avatar img{width:100%;max-width:100%;border-radius:18px !important;padding:0;border:0}
+  .sidebar .author__content{display:block;padding:0}
+}

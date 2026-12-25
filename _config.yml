@@ -43,12 +43,24 @@ search: true
 # SEO globale
 author:
   name: "Tour Roma"
-  avatar: "/assets/images/tour/roma-in-3-giorni.jpg"
+  avatar: "/assets/images/tour/agente.webp"
   bio: "Tour, biglietti ed escursioni a Roma. Scrivici data e numero di persone: ti rispondiamo con disponibilità e prezzo."
   links:
     - label: "Contatti"
       icon: "fas fa-fw fa-envelope"
       url: "/contatti/"
+    - label: "I tour"
+      icon: "fas fa-fw fa-walking"
+      url: "/tour/"
+    - label: "Biglietti"
+      icon: "fas fa-fw fa-ticket-alt"
+      url: "/biglietti/"
+    - label: "Escursioni"
+      icon: "fas fa-fw fa-bus"
+      url: "/escursioni/"
+    - label: "Guide gratuite"
+      icon: "fas fa-fw fa-map"
+      url: "/guide/"
 
 social:
   links: []
