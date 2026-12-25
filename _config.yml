@@ -42,9 +42,9 @@ search: true
 
 # SEO globale
 author:
-  name: "Nome autore"
-  avatar: "/assets/images/autore-segnaposto.svg"
-  bio: "Scrivi qui una breve presentazione dell'autore o del sito: chi sei, di cosa ti occupi e come contattarti."
+  name: "Tour Roma"
+  avatar: "/assets/images/tour/roma-in-3-giorni.jpg"
+  bio: "Tour, biglietti ed escursioni a Roma. Scrivici data e numero di persone: ti rispondiamo con disponibilità e prezzo."
   links:
     - label: "Contatti"
       icon: "fas fa-fw fa-envelope"
@@ -151,7 +151,7 @@ defaults:
       type: posts
     values:
       layout: single
-      author_profile: false
+      author_profile: true
       read_time: true
       comments: true
       share: true
@@ -167,28 +167,28 @@ defaults:
       type: tour
     values:
       layout: single
-      author_profile: false
+      author_profile: true
       share: true
   - scope:
       path: ""
       type: biglietti
     values:
       layout: single
-      author_profile: false
+      author_profile: true
       share: true
   - scope:
       path: ""
       type: escursioni
     values:
       layout: single
-      author_profile: false
+      author_profile: true
       share: true
   - scope:
       path: ""
       type: guide
     values:
       layout: single
-      author_profile: false
+      author_profile: true
       share: true
   - scope:
       path: ""
