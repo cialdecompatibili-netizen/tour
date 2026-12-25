@@ -9,5 +9,7 @@ main:
     url: /#escursioni
   - title: "Guide"
     url: /#guide
+  - title: "Blog"
+    url: /blog/
   - title: "Contatti"
     url: /contatti/
