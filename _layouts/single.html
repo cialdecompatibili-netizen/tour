@@ -28,7 +28,7 @@ PER CAMBIARE COSA COMPARE usa il front matter della pagina (header, share, relat
   {% endunless %}
 {% endif %}
 
-<div id="main" role="main"{% if page.collection == "posts" %} class="has-postside"{% endif %}>
+<div id="main" role="main"{% if page.collection == "posts" and site.data.sidebar.foto != blank %} class="has-postside"{% endif %}>
   {% include sidebar.html locale=locale %}
 
   <article class="page h-entry" itemscope itemtype="https://schema.org/CreativeWork"{% if page.locale %} lang="{{ page.locale }}"{% endif %}>
