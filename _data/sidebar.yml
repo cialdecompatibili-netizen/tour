@@ -6,3 +6,6 @@
 foto: ""
 titolo: ""
 testo: ""
+# Box "Prenota o chiedi info" (colonna destra). Vuoto = bottone nascosto.
+telefono: ""   # es. "+39 333 123 4567"
+whatsapp: ""   # solo cifre con prefisso, es. "393331234567"
