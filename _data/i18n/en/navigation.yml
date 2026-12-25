@@ -1,13 +1,13 @@
 main:
   - title: "Home"
     url: /en/
-  - title: "Services"
-    url: /en/services/
-  - title: "Blog"
-    url: /en/blog/
-  - title: "Shop"
-    url: /en/shop/
-  - title: "About us"
-    url: /en/about-us/
+  - title: "Tours"
+    url: /en/#tour
+  - title: "Tickets"
+    url: /en/#biglietti
+  - title: "Day trips"
+    url: /en/#escursioni
+  - title: "Guides"
+    url: /en/#guide
   - title: "Contact"
     url: /en/contact/
