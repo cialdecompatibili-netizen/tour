@@ -21,6 +21,8 @@ NON toccare: gli attributi data-pg* abilitano la paginazione del sito (assets/js
   {%- assign mesi = "gennaio,febbraio,marzo,aprile,maggio,giugno,luglio,agosto,settembre,ottobre,novembre,dicembre" | split: "," -%}
 {%- endif -%}
 {%- assign posts_l = site.posts | where: "lang", page.lang -%}
+{%- assign coll = include.coll -%}
+{%- if coll -%}{%- assign posts_l = site[coll] | where: "lang", page.lang | sort: "ordine" -%}{%- endif -%}
 {%- assign cdat_all = site.data.i18n[L].categorie | default: site.data.categorie -%}
 {%- assign cdata = cdat_all | where: "nome", cat_nome | first -%}
 {%- assign n = 0 -%}
@@ -66,12 +68,13 @@ NON toccare: gli attributi data-pg* abilitano la paginazione del sito (assets/js
     {%- unless all_mode %}
     <p class="cl-crumb"><a href="{% include url-ref.html ref="blog" %}">Blog</a> &rsaquo; {{ cat_nome }}</p>
     {%- endunless %}
-    <h1 class="cl-h1">{% if all_mode %}Blog{% else %}{{ cat_nome }}{% endif %}</h1>
-    {%- if all_mode %}
+    <h1 class="cl-h1">{% if coll %}{{ page.title }}{% elsif all_mode %}Blog{% else %}{{ cat_nome }}{% endif %}</h1>
+    {%- if coll %}{% elsif all_mode %}
     <p class="cl-desc">{{ t_blogdesc }}</p>
     {%- elsif cdata.descrizione and cdata.descrizione != "" %}
     <p class="cl-desc">{{ cdata.descrizione | strip_html }}</p>
     {%- endif %}
+    {%- unless coll %}
     <span class="cl-count">{{ n }} {% if n == 1 %}{{ t_one }}{% else %}{{ t_many }}{% endif %}</span>
     <nav class="cl-topics" aria-label="{{ t_other }}">
       <a href="{% include url-ref.html ref="blog" %}"{% if all_mode %} class="on" aria-current="page"{% endif %}>{{ t_all }}</a>
@@ -81,6 +84,7 @@ NON toccare: gli attributi data-pg* abilitano la paginazione del sito (assets/js
       {%- if cp %}<a href="{{ cp.url | relative_url }}"{% if c == cat_nome %} class="on" aria-current="page"{% endif %}>{{ c }}</a>{% endif -%}
       {%- endfor %}
     </nav>
+    {%- endunless %}
   </header>
 
   {%- if n == 0 %}
@@ -91,15 +95,15 @@ NON toccare: gli attributi data-pg* abilitano la paginazione del sito (assets/js
     {%- if all_mode or p.categories contains cat_nome -%}
     {%- assign m = p.date | date: "%-m" | minus: 1 -%}
     {%- assign kick = cat_nome -%}
-    {%- if all_mode -%}{%- assign pcs = p.categories | where_exp: "c", "c != page.lang" -%}{%- assign kick = pcs | first -%}{%- endif %}
+    {%- if coll -%}{%- assign kick = page.title -%}{%- elsif all_mode -%}{%- assign pcs = p.categories | where_exp: "c", "c != page.lang" -%}{%- assign kick = pcs | first -%}{%- endif %}
     <li class="cl-item">
-      <a class="cl-img" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">{% if p.header.teaser %}<img src="{{ p.header.teaser | relative_url }}" alt="" loading="lazy">{% endif %}</a>
+      <a class="cl-img" href="{{ p.url | relative_url }}" tabindex="-1" aria-hidden="true">{% assign img = p.foto | default: p.header.teaser %}{% if img %}<img src="{{ img | relative_url }}" alt="" loading="lazy">{% endif %}</a>
       <div class="cl-body">
         <span class="cl-kick">{{ kick }}</span>
         <a class="cl-title" href="{{ p.url | relative_url }}">{{ p.title }}</a>
-        <div class="cl-ex">{{ p.excerpt | strip_html | strip_newlines | truncate: 220 }}</div>
-        <div class="cl-meta">{% if L == "en" %}{{ mesi[m] }} {{ p.date | date: "%-d, %Y" }}{% else %}{{ p.date | date: "%-d" }} {{ mesi[m] }} {{ p.date | date: "%Y" }}{% endif %} · {{ p.content | number_of_words | divided_by: 200 | plus: 1 }} {{ t_min }}</div>
-        <a class="cl-more" href="{{ p.url | relative_url }}">{{ t_read }} &rarr;</a>
+        <div class="cl-ex">{{ p.description | default: p.excerpt | strip_html | strip_newlines | truncate: 220 }}</div>
+        {% unless coll %}<div class="cl-meta">{% if L == "en" %}{{ mesi[m] }} {{ p.date | date: "%-d, %Y" }}{% else %}{{ p.date | date: "%-d" }} {{ mesi[m] }} {{ p.date | date: "%Y" }}{% endif %} · {{ p.content | number_of_words | divided_by: 200 | plus: 1 }} {{ t_min }}</div>{% endunless %}
+        <a class="cl-more" href="{{ p.url | relative_url }}">{% if coll %}{% if L == "en" %}Details{% else %}Scopri{% endif %}{% else %}{{ t_read }}{% endif %} &rarr;</a>
       </div>
     </li>
     {%- endif -%}

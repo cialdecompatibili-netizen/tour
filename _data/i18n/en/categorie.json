@@ -1,18 +1,3 @@
 [
-  {
-    "nome": "Tours",
-    "descrizione": "Guided visits in Rome."
-  },
-  {
-    "nome": "Tickets",
-    "descrizione": "Museum and monument entry."
-  },
-  {
-    "nome": "Day trips",
-    "descrizione": "Day trips from Rome."
-  },
-  {
-    "nome": "Guides",
-    "descrizione": "Tips before you go."
-  }
+  {"nome": "News", "descrizione": "News and updates."}
 ]

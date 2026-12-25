@@ -5,10 +5,14 @@
 // Usa le funzioni globali di index.html: tok, ghGet, ghPut, dec, showMsg, startDeployPolling, REPO.
 (function(){
 const C={
+  tour:{dir:'_tour',nome:'Tour',plur:'Tour',icon:'🏛',ord:'ordine',ordLabel:'Ordine (1 = primo)',roma:'tours'},
+  biglietti:{dir:'_biglietti',nome:'Biglietto',plur:'Biglietti',icon:'🎟',ord:'ordine',ordLabel:'Ordine (1 = primo)',roma:'tickets'},
+  escursioni:{dir:'_escursioni',nome:'Escursione',plur:'Escursioni',icon:'🚌',ord:'ordine',ordLabel:'Ordine (1 = primo)',roma:'day-trips'},
+  guide:{dir:'_guide',nome:'Guida',plur:'Guide',icon:'🧭',ord:'ordine',ordLabel:'Ordine (1 = primo)',roma:'guides'},
   servizi:{dir:'_servizi',nome:'Servizio',plur:'Servizi',icon:'🛠',ord:'ordine',ordLabel:'Ordine (1 = primo)'},
   progetti:{dir:'_progetti',nome:'Progetto',plur:'Progetti',icon:'🏗',ord:'importance',ordLabel:'Importanza (1 = primo)'}
 };
-const st={servizi:{path:null},progetti:{path:null}};
+const st=Object.fromEntries(Object.keys(C).map(k=>[k,{path:null}]));
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/\\/g,'\\\\').replace(/"/g,'\\"');
 const slug=t=>t.toLowerCase().replace(/[àáâ]/g,'a').replace(/[èéê]/g,'e').replace(/[ìí]/g,'i').replace(/[òó]/g,'o').replace(/[ùú]/g,'u').replace(/[^a-z0-9\s-]/g,'').trim().replace(/\s+/g,'-');
@@ -26,6 +30,8 @@ function build(k){
     <div style="margin-bottom:16px"><button class="btn btn-secondary" onclick="collTorna('${k}')">← Torna a ${c.plur.toLowerCase()}</button></div>
     <div class="card"><div class="card-title" id="c-${k}-titolo-ed">Nuovo ${c.nome.toLowerCase()}</div>
       <div class="field"><label>Titolo *</label><input type="text" id="c-${k}-title"></div>
+      ${c.roma?`<div class="grid2"><div class="field"><label>Lingua</label><select id="c-${k}-lang"><option value="it">Italiano</option><option value="en">Inglese</option></select></div>
+      <div class="field"><label>Foto</label><input type="text" id="c-${k}-foto" placeholder="/assets/images/tour/nome.jpg"><input type="file" accept="image/*" onchange="collFoto('${k}',this)"></div></div>`:''}
       <div class="grid2">
         <div class="field"><label>${c.ordLabel}</label><input type="number" id="c-${k}-ord" placeholder="1"></div>
         <div class="field"><label>Mostra in home</label><select id="c-${k}-home"><option value="true">Sì</option><option value="false">No</option></select></div>
@@ -45,8 +51,9 @@ function build(k){
 function init(){
   const main=document.querySelector('main.main'); if(!main)return;
   const shop=[...document.querySelectorAll('.nav-label')].find(e=>e.textContent.trim()==='Impostazioni');
-  let nav='<div class="nav-label">Servizi e lavori svolti</div>';
+  let nav='<div class="nav-label">Roma</div>';
   for(const k in C){
+    if(k==='servizi')nav+='<div class="nav-label">Servizi e lavori svolti</div>';
     main.insertAdjacentHTML('beforeend',build(k));
     nav+=`<button class="nav-item" onclick="collShow('${k}',this)"><span class="icon">${C[k].icon}</span>${C[k].plur}</button>`;
   }
@@ -74,17 +81,17 @@ window.collCarica=async function(k){
       const r=await ghGet(f.path), d=await r.json(), raw=dec(d.content).replace(/\r\n/g,'\n');
       const fm=(raw.match(/^---\n([\s\S]+?)\n---/)||[])[1]||'';
       const g=n=>{const x=fm.match(new RegExp('^'+n+':[ \\t]*"?(.*?)"?[ \\t]*$','m'));return x?x[1].replace(/\\"/g,'"'):'';};
-      return {f,nome,title:g('title')||nome,foto:g('foto'),ord:parseInt(g(C[k].ord))||99,home:g('in_home')!=='false'};
+      return {f,nome,url:g('permalink'),title:g('title')||nome,foto:g('foto'),ord:parseInt(g(C[k].ord))||99,home:g('in_home')!=='false'};
     }catch(e){return {f,nome,title:nome,foto:'',ord:99,home:true};}
   }));
   rows.sort((a,b)=>a.ord-b.ord||a.title.localeCompare(b.title));
   const h=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
   const L=window.FOTOLIB;
   el.innerHTML=`<input type="search" class="wp-search" placeholder="Cerca ${C[k].plur.toLowerCase()}" oninput="collFiltra(this)">
-  <table class="wp-list"><thead><tr><th class="wp-th"></th><th>Titolo</th><th>${k==='servizi'?'Ordine':'Importanza'}</th><th>In home</th></tr></thead><tbody>`+
+  <table class="wp-list"><thead><tr><th class="wp-th"></th><th>Titolo</th><th>${C[k].ord==='ordine'?'Ordine':'Importanza'}</th><th>In home</th></tr></thead><tbody>`+
   rows.map(x=>`<tr data-q="${h((x.title+' '+x.nome).toLowerCase())}"><td class="wp-th"><div>${x.foto&&L?`<img loading="lazy" alt="" src="${L.url(x.foto)}">`:''}</div></td>
     <td><a class="wp-t" onclick="collModifica('${k}','${x.f.path}')">${h(x.title)}</a>
-    <div class="wp-ra"><a onclick="collModifica('${k}','${x.f.path}')">Modifica</a> | <a class="del" onclick="collElimina('${k}','${x.f.path}','${x.f.sha}')">Elimina</a> | <a href="${base}${k}/${x.nome}/" target="_blank" rel="noopener">Visualizza</a></div></td>
+    <div class="wp-ra"><a onclick="collModifica('${k}','${x.f.path}')">Modifica</a> | <a class="del" onclick="collElimina('${k}','${x.f.path}','${x.f.sha}')">Elimina</a> | <a href="${x.url?base+x.url.slice(1):base+k+'/'+x.nome+'/'}" target="_blank" rel="noopener">Visualizza</a></div></td>
     <td class="wp-n">${x.ord===99?'–':x.ord}</td><td class="wp-n">${x.home?'Sì':'No'}</td></tr>`).join('')+
   `</tbody></table><div class="hint" style="margin-top:8px">${rows.length} ${rows.length===1?C[k].nome.toLowerCase():C[k].plur.toLowerCase()}</div>`;
 };
@@ -103,7 +110,7 @@ function vista(k,titolo){
 }
 window.collNuovo=function(k){
   ['title','ord','desc','seot','seod','faq','corpo'].forEach(f=>$(`c-${k}-${f}`).value=''); $(`c-${k}-home`).value='true'; ['fkw','foto','chips'].forEach(x=>{if($(`c-${k}-${x}`))$(`c-${k}-${x}`).value='';});
-  st[k].path=null; vista(k,'Nuovo '+C[k].nome.toLowerCase());
+  if($(`c-${k}-lang`))$(`c-${k}-lang`).value='it'; st[k].path=null; vista(k,'Nuovo '+C[k].nome.toLowerCase());
 };
 window.collModifica=async function(k,path){
   const res=await ghGet(path); if(!res.ok)return;
@@ -115,7 +122,7 @@ window.collModifica=async function(k,path){
   $(`c-${k}-desc`).value=m.description||m.excerpt||''; $(`c-${k}-corpo`).value=fm[2].trim();
   $(`c-${k}-seot`).value=m.seo_title||''; $(`c-${k}-seod`).value=m.seo_description||''; if($(`c-${k}-fkw`))$(`c-${k}-fkw`).value=m.focus_keyword||''; if($(`c-${k}-foto`))$(`c-${k}-foto`).value=m.foto||''; if($(`c-${k}-chips`)){let ch=[];try{ch=JSON.parse(m.chips||'[]');}catch(x){} $(`c-${k}-chips`).value=ch.join(', ');}
   {const fq=[],re=/^[ \t]+-[ \t]+q:[ \t]*"(.*)"[ \t]*\n[ \t]+a:[ \t]*"(.*)"[ \t]*$/gm;let z;while((z=re.exec(fm[1]))){fq.push(z[1].replace(/\\"/g,'"')+' | '+z[2].replace(/\\"/g,'"'));} $(`c-${k}-faq`).value=fq.join('\n');}
-  st[k].path=path; vista(k,'Modifica '+C[k].nome.toLowerCase());
+  if($(`c-${k}-lang`))$(`c-${k}-lang`).value=m.lang==='en'?'en':'it'; st[k].path=path; vista(k,'Modifica '+C[k].nome.toLowerCase());
 };
 window.collSalva=async function(k){
   const c=C[k],msg=`c-${k}-msg`;
@@ -123,12 +130,20 @@ window.collSalva=async function(k){
   const titolo=$(`c-${k}-title`).value.trim(); if(!titolo)return showMsg(msg,'⚠️ Titolo obbligatorio.','err');
   const ord=$(`c-${k}-ord`).value.trim()||'99', home=$(`c-${k}-home`).value, desc=$(`c-${k}-desc`).value.trim(), corpo=$(`c-${k}-corpo`).value.trim();
   const seot=$(`c-${k}-seot`).value.trim(), seod=$(`c-${k}-seod`).value.trim(), faqT=$(`c-${k}-faq`).value, fkw=($(`c-${k}-fkw`)?$(`c-${k}-fkw`).value.trim():''), foto=($(`c-${k}-foto`)?$(`c-${k}-foto`).value.trim():''), chips=($(`c-${k}-chips`)?$(`c-${k}-chips`).value.split(',').map(s=>s.trim()).filter(Boolean):[]);
-  const path=st[k].path||`${c.dir}/${slug(titolo)}.md`;
+  const lang=$(`c-${k}-lang`)?$(`c-${k}-lang`).value:'it';
+  const path=st[k].path||`${c.dir}/${lang==='en'?'en-':''}${slug(titolo)}.md`;
   let sha,extra=[];
   if(st[k].path){ // modifica: tengo gli altri campi del frontmatter (date, categories, ecc.)
     const r=await ghGet(path); if(r.ok){const d=await r.json(); sha=d.sha;
       const fm=dec(d.content).replace(/\r\n/g,'\n').match(/^---\n([\s\S]+?)\n---/);
       if(fm){let inFaq=false;extra=fm[1].split('\n').filter(l=>{if(/^faq:/.test(l)){inFaq=true;return false;} if(inFaq&&/^\s/.test(l))return false; inFaq=false; return !/^(title|description|seo_title|seo_description|focus_keyword|foto|chips|ordine|importance|in_home|layout):/.test(l);});}}
+  }
+  if(c.roma){ // lingua, indirizzo e miniatura
+    const vecchio=extra.find(l=>/^permalink:/.test(l));
+    extra=extra.filter(l=>!/^(lang|locale|tr|permalink|header|excerpt):/.test(l)&&!/^\s+teaser:/.test(l));
+    extra.push(vecchio||`permalink: ${lang==='en'?'/en/'+c.roma:'/'+k}/${slug(titolo)}/`);
+    if(lang==='en')extra.push('lang: en','locale: en','tr: tradotto');
+    if(foto)extra.push('header:',`  teaser: ${foto}`);
   }
   if(!st[k].path&&k==='servizi')extra=['categories:','  - servizi'];
   const faqL=faqT.split('\n').map(s=>s.trim()).filter(s=>s.includes('|')).map(s=>{const i=s.indexOf('|');return `  - q: "${esc(s.slice(0,i).trim())}"\n    a: "${esc(s.slice(i+1).trim())}"`;});
@@ -137,6 +152,17 @@ window.collSalva=async function(k){
   const res=await ghPut(path,`${c.nome}: ${titolo}`,md,sha);
   if(res.ok){showMsg(msg,`✅ ${c.nome} salvato!`,'ok');startDeployPolling();st[k].path=path;}
   else{const j=await res.json();showMsg(msg,'❌ '+j.message,'err');}
+};
+window.collFoto=function(k,inp){
+  const f=inp.files[0]; if(!f||!tok())return showMsg(`c-${k}-msg`,'⚠️ Token mancante.','err');
+  const r=new FileReader();
+  r.onload=async()=>{
+    const path=`assets/images/tour/${Date.now()}-${slug(f.name.replace(/\.[^.]+$/,''))}.${f.name.split('.').pop().toLowerCase()}`;
+    showMsg(`c-${k}-msg`,'⏳ Carico la foto...','');
+    const res=await fetch(`https://api.github.com/repos/${REPO}/contents/${path}`,{method:'PUT',headers:{'Authorization':`token ${tok()}`,'Content-Type':'application/json'},body:JSON.stringify({message:`Foto: ${path}`,content:r.result.split(',')[1]})});
+    if(res.ok){$(`c-${k}-foto`).value='/'+path;showMsg(`c-${k}-msg`,'✅ Foto caricata: ora salva.','ok');}else showMsg(`c-${k}-msg`,'❌ Foto non caricata','err');
+  };
+  r.readAsDataURL(f);
 };
 window.collElimina=async function(k,path,sha){
   if(!confirm('Eliminare?')||!tok())return;

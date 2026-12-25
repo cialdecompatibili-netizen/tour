@@ -61,6 +61,7 @@ PER CAMBIARE COSA COMPARE usa il front matter della pagina (header, share, relat
           </aside>
         {% endif %}
         {%- comment -%} Copertina articolo: header.teaser in testa, adattiva (mai ritagliata, mai oltre la sua dimensione). {%- endcomment -%}
+        {% assign sez = "tour,biglietti,escursioni,guide" | split: "," %}{% if sez contains page.collection and page.foto %}<figure class="post-cover"><img src="{{ page.foto | relative_url }}" alt="{{ page.title | escape }}"></figure>{% endif %}
         {% if page.collection == "posts" and page.header.teaser and page.header.image == nil and page.header.overlay_image == nil %}
           {% assign cover_file = page.header.teaser | split: "/" | last %}
           {% unless content contains cover_file %}

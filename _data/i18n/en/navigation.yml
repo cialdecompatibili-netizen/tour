@@ -2,13 +2,13 @@ main:
   - title: "Home"
     url: /en/
   - title: "Tours"
-    url: /en/blog/tours/
+    url: /en/tours/
   - title: "Tickets"
-    url: /en/blog/tickets/
+    url: /en/tickets/
   - title: "Day trips"
-    url: /en/blog/day-trips/
+    url: /en/day-trips/
   - title: "Guides"
-    url: /en/blog/guides/
+    url: /en/guides/
   - title: "Blog"
     url: /en/blog/
   - title: "Contact"

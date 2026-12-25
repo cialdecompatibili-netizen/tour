@@ -80,6 +80,18 @@ future: true
 # servizi / progetti -> collezioni opzionali (cartelle _servizi/ e _progetti/ da creare se servono,
 #                       gestite da admin > Servizi / Progetti). Se la cartella non esiste: nessun effetto.
 collections:
+  tour:
+    output: true
+    permalink: /tour/:name/
+  biglietti:
+    output: true
+    permalink: /biglietti/:name/
+  escursioni:
+    output: true
+    permalink: /escursioni/:name/
+  guide:
+    output: true
+    permalink: /guide/:name/
   negozio:
     output: true
     permalink: /negozio/:name/
@@ -139,7 +151,7 @@ defaults:
       type: posts
     values:
       layout: single
-      author_profile: true
+      author_profile: false
       read_time: true
       comments: true
       share: true
@@ -150,6 +162,34 @@ defaults:
     values:
       layout: single
       author_profile: false
+  - scope:
+      path: ""
+      type: tour
+    values:
+      layout: single
+      author_profile: false
+      share: true
+  - scope:
+      path: ""
+      type: biglietti
+    values:
+      layout: single
+      author_profile: false
+      share: true
+  - scope:
+      path: ""
+      type: escursioni
+    values:
+      layout: single
+      author_profile: false
+      share: true
+  - scope:
+      path: ""
+      type: guide
+    values:
+      layout: single
+      author_profile: false
+      share: true
   - scope:
       path: ""
       type: products

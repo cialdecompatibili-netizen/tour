@@ -2,13 +2,13 @@ main:
   - title: "Home"
     url: /
   - title: "I tour"
-    url: /blog/tour/
+    url: /tour/
   - title: "Biglietti"
-    url: /blog/biglietti/
+    url: /biglietti/
   - title: "Escursioni"
-    url: /blog/escursioni/
+    url: /escursioni/
   - title: "Guide"
-    url: /blog/guide/
+    url: /guide/
   - title: "Blog"
     url: /blog/
   - title: "Contatti"
